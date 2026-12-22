@@ -472,7 +472,6 @@ body {
 
 #member-activity {
   background: var(--vt-fill);
-  border-radius: 0;
   overflow: hidden;
 }
 
