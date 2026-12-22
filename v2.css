@@ -699,7 +699,7 @@ body {
   border-color: transparent;
   color: var(--vt-accent);
 }
-                                      
+
 /* Plane & Bottom Node Directory */
 #Wrapper .box:has(> .inner > a.item_node) > .header:has(> .spacer + span[style]) {
   background-color: var(--vt-fill-subtle) !important;
