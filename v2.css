@@ -699,13 +699,7 @@ body {
   border-color: transparent;
   color: var(--vt-accent);
 }
-                    
-#Wrapper #Tabs > a[href="/?tab=members"] {
-  display: none !important;
-}
-#Wrapper #Tabs > a[href="/?tab=planet"] {
-  display: none !important;
-}                    
+                                      
 /* Plane & Bottom Node Directory */
 #Wrapper .box:has(> .inner > a.item_node) > .header:has(> .spacer + span[style]) {
   background-color: var(--vt-fill-subtle) !important;
