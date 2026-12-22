@@ -529,9 +529,8 @@ body {
 
 /* Hide the exact two homepage links confirmed in the supplied DOM screenshot. */
 #Wrapper #Tabs > a[href="/?tab=members"],
-#Wrapper #Tabs > a[href="/zplanet"] {
+#Wrapper #Tabs > a[href="/planet"] {
   display: none !important;
-  visibility: hidden !important;
 }
 
 #Wrapper #SecondaryTabs {
