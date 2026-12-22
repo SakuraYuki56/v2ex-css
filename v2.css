@@ -1,11 +1,4 @@
-/*!
- * V2EX Theme: Cupertino (iOS / macOS Apple HIG)
- * Pure CSS 路 Light & Dark Adaptive (`light-dark()`)
- * Inspired by macOS Sequoia & iOS 18 Human Interface Guidelines
- */
 
-/* V2EX 鑺傜偣锛堝 /go/muse锛変細鍦ㄩ〉闈腑鍚庨儴娉ㄥ叆鑷繁鐨勫唴鑱旀牱寮忥紝
-   杩欓噷鐢ㄧ暐楂樹竴绾х殑浼樺厛绾ч槻瀹堬紝閬垮厤鑺傜偣鏍峰紡绌块€忎富棰橈紱涓婚鑷韩鏇撮珮浼樺厛绾ц鍒欎粛浼氳儨鍑恒€� */
 body a:link,
 body a:visited,
 body a:active { color: var(--link-color); }
@@ -479,7 +472,7 @@ body {
 
 #member-activity {
   background: var(--vt-fill);
-  border-radius: var(--vt-radius-pill);
+  border-radius: 0;
   overflow: hidden;
 }
 
