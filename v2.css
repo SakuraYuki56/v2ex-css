@@ -427,7 +427,7 @@ body {
   border-bottom: 1px solid var(--vt-line);
 }
 
-#Wrapper .box > :is(.cell, .inner, .header):last-child {
+#W#TopicsHot .cell {:last-child {
   border-bottom: 0;
 }
 
@@ -551,7 +551,7 @@ body {
 
 /* Topic List Rows */
 #Wrapper .box > .cell.item {
-  padding: 13px 18px !important;
+  padding: 18px 18px !important;
   transition: background-color 0.14s ease;
 }
 
@@ -661,7 +661,7 @@ body {
 
 /* Rightbar Hot Topics & Nodes Sidebar */
 #TopicsHot .cell {
-  padding: 10px 15px !important;
+  padding: 14px 15px !important;
 }
 
 #TopicsHot .item_hot_topic_title {
