@@ -534,6 +534,7 @@ body {
 #Wrapper #Tabs > a[href="/?tab=members"],
 #Wrapper #Tabs > a[href="/planet"] {
   display: none !important;
+  visibility: hidden !important;
 }
 
 #Wrapper #SecondaryTabs {
@@ -668,7 +669,8 @@ body {
 
 #Wrapper :is(a.count_livid, a.count_orange, a.count_blue, a.count_green):hover {
   background-color: var(--vt-accent);
-  color: var(--vt-accent-ink);
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
 }
 
 /* Rightbar Hot Topics & Nodes Sidebar */
@@ -941,7 +943,8 @@ body {
 #Wrapper .page_current {
   background-color: var(--vt-accent) !important;
   border-color: transparent !important;
-  color: var(--vt-accent-ink) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
 }
 
 #Wrapper input.page_input {
@@ -1279,7 +1282,8 @@ body > .select2-container--open .select2-results__option[aria-selected="true"] {
 body > .select2-container--open .select2-results__option--highlighted,
 body > .select2-container--open .select2-results__option--highlighted[aria-selected] {
   background-color: var(--vt-accent) !important;
-  color: var(--vt-accent-ink) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
 }
 
 /* macOS Push Buttons (.super.button) */
@@ -1311,19 +1315,23 @@ body > .select2-container--open .select2-results__option--highlighted[aria-selec
 /* Primary Action CTA (Submit / Signup / Tip) */
 :is(#Wrapper, #Top, #site-header) :is(
   input[type="submit"],
+  input.super.normal.button,
   button[type="submit"],
   a[href="/signup"],
   #tip-button
 ).super.button {
   background: var(--vt-accent) !important;
   border-color: transparent !important;
-  color: var(--vt-accent-ink) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
   font-weight: 500;
+  text-shadow: none !important;
   box-shadow: 0 1px 3px rgba(8, 122, 80, 0.24) !important;
 }
 
 :is(#Wrapper, #Top, #site-header) :is(
   input[type="submit"],
+  input.super.normal.button,
   button[type="submit"],
   a[href="/signup"],
   #tip-button
