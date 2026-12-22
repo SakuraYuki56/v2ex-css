@@ -66,13 +66,13 @@ body .node-header > .page-content-header a { color: var(--link-color); }
   --vt-faint: light-dark(#8e8e93, #636366);
 
   /* Green Accent System — fresh emerald in light mode, softer mint in dark mode */
-  --vt-accent: light-dark(#1dce86, #63e6ad);
-  --vt-accent-hover: light-dark(#16b978, #83efbf);
-  --vt-accent-strong: light-dark(#087a50, #9af2ca);
-  --vt-accent-ink: light-dark(#073b2b, #073b2b);
-  --vt-accent-soft: light-dark(rgba(29, 206, 134, 0.11), rgba(99, 230, 173, 0.16));
-  --vt-accent-ring: light-dark(rgba(29, 206, 134, 0.30), rgba(99, 230, 173, 0.34));
-  --vt-green: light-dark(#1dce86, #63e6ad);
+  --vt-accent: light-dark(#238a66, #69b99a);
+  --vt-accent-hover: light-dark(#1d7859, #82c9aa);
+  --vt-accent-strong: light-dark(#176b50, #a0d6bc);
+  --vt-accent-ink: light-dark(#092d22, #092d22);
+  --vt-accent-soft: light-dark(rgba(35, 138, 102, 0.10), rgba(105, 185, 154, 0.14));
+  --vt-accent-ring: light-dark(rgba(35, 138, 102, 0.26), rgba(105, 185, 154, 0.30));
+  --vt-green: light-dark(#238a66, #69b99a);
   --vt-orange: light-dark(#ff9500, #ff9f0a);
   --vt-orange-soft: light-dark(rgba(255, 149, 0, 0.13), rgba(255, 159, 10, 0.2));
   --vt-switch-off: light-dark(#e5e5ea, #39393d);
@@ -136,7 +136,7 @@ body .node-header > .page-content-header a { color: var(--link-color); }
   --reply-posted-background-color: var(--vt-accent-soft);
 
   /* Threaded Reply Lane Palette (Apple HIG System Accents) */
-  --reply-line-0: light-dark(#1dce86, #63e6ad);
+  --reply-line-0: light-dark(#238a66, #69b99a);
   --reply-line-1: light-dark(#0f9f78, #55d6c2);
   --reply-line-2: light-dark(#ff9500, #ff9f0a);
   --reply-line-3: light-dark(#af52de, #bf5af2);
@@ -520,8 +520,8 @@ body {
   border-radius: 8px;
   background: var(--vt-accent) !important;
   background-color: var(--vt-accent) !important;
-  color: var(--vt-accent-ink) !important;
-  -webkit-text-fill-color: var(--vt-accent-ink) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
   font-size: 13.5px;
   font-weight: 600;
   line-height: 1.35;
