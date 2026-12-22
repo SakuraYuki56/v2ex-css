@@ -427,7 +427,7 @@ body {
   border-bottom: 1px solid var(--vt-line);
 }
 
-#W#TopicsHot .cell {:last-child {
+#Wrapper .box > :is(.cell, .inner, .header):last-child {
   border-bottom: 0;
 }
 
@@ -522,6 +522,12 @@ body {
   line-height: 1.35;
   text-decoration: none;
   box-shadow: 0 1px 3px rgba(0, 113, 227, 0.25);
+
+/* Hide Members and Planet Tabs on the Homepage */
+#Wrapper #Tabs > a[href="/?tab=members"],
+#Wrapper #Tabs > a[href="/zplanet"] {
+  display: none !important;
+}
 }
 
 #Wrapper #SecondaryTabs {
